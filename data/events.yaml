@@ -10,20 +10,6 @@ events:
     verified, so this all-day entry uses the announced date.
   status: confirmed
   updated_at: '2026-10-09T07:21:18.273524+00:00'
-- id: crimson-desert-charting-the-unknown
-  title: Charting the Unknown
-  type: dlc
-  status: confirmed
-  start_at: '2026-10-29T22:00:00Z'
-  source_timezone: UTC
-  source_url: https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140
-  notes: Version 2.04.00 confirms the DLC is live at the previously announced October
-    29, 2026 22:00 UTC release time, or 23:00 Europe/Prague. The final patch adds
-    new character story quests, ocean and underwater exploration, ships and maritime
-    trading, expanded housing, claimable castles, business management, and broad gameplay,
-    map and graphics improvements.
-  game_id: crimson-desert
-  updated_at: '2026-10-30T07:00:04+00:00'
 - id: marathon-symbiosis
   game_id: marathon
   title: Symbiosis
@@ -92,32 +78,6 @@ events:
   id: diablo-iv-season-16-ptr-3-3-0
   game_id: diablo-iv
   updated_at: '2026-10-23T06:00:05+00:00'
-- logical_key: talebound-ptr-demo
-  title: Talebound PTR Demo begins
-  type: beta
-  status: confirmed
-  date: '2026-10-30'
-  source_url: https://news.blizzard.com/en-us/article/24313107/join-in-the-talebound-demo-on-october-30
-  notes: 'Official PTR demo window: October 30 through November 1, 2026. The demo
-    includes the Red Hollow introduction, three tales, three classes and three difficulty
-    levels, and requires no subscription. No exact opening or closing hour is published,
-    so this all-day entry records the confirmed start date.'
-  id: world-of-warcraft-retail-talebound-ptr-demo
-  game_id: world-of-warcraft-retail
-  updated_at: '2026-10-27T06:58:15+00:00'
-- logical_key: housing-guild-neighborhoods-ptr-test
-  title: Housing Guild Neighborhoods PTR Test begins
-  type: beta
-  status: confirmed
-  date: '2026-10-30'
-  source_url: https://news.blizzard.com/en-us/article/24241096/updated-10-30-midnight-prologue-the-warning-content-update-and-housing-early-access
-  notes: 'Official limited-time PTR window: October 30 through October 31, 2026. The
-    test focuses on guild neighborhoods and resets existing houses and neighborhoods;
-    a Midnight license is not required. Blizzard supplies no exact opening or closing
-    hour, so this all-day entry records the confirmed start date.'
-  id: world-of-warcraft-retail-housing-guild-neighborhoods-ptr-test
-  game_id: world-of-warcraft-retail
-  updated_at: '2026-10-30T07:00:04+00:00'
 - logical_key: mop-classic-joyous-journeys-november-2026
   title: 'Mists of Pandaria Classic: Joyous Journeys begins'
   type: season
@@ -222,3 +182,29 @@ events:
   id: diablo-iv-season-16-tyraels-gambit
   game_id: diablo-iv
   updated_at: '2026-11-27T07:00:03+00:00'
+- logical_key: ceasefire-map-condition
+  title: Ceasefire PvE map condition begins
+  type: major_update
+  date: '2026-12-08'
+  status: confirmed
+  source_url: https://arcraiders.com/news/pve-returns-as-map-condition
+  notes: Embark confirms that PvE returns December 8 as the recurring Ceasefire map
+    condition rather than a separate mode. It offers lower-tension cooperative raids
+    with adjusted loot, stronger ARC enemies and protections against common griefing;
+    no exact launch hour is published.
+  id: arc-raiders-ceasefire-map-condition
+  game_id: arc-raiders
+  updated_at: '2026-12-01T06:59:29+00:00'
+- logical_key: breakthrough-0-5-2-0
+  title: Breakthrough 0.5.2.0
+  type: major_update
+  date: '2026-12-03'
+  status: confirmed
+  source_url: https://store.steampowered.com/news/app/2479810/view/677390404958552137
+  notes: MADFINGER confirms the December 3 release date without an exact launch hour.
+    The patch adds refined movement and weapon handling, faster tactical leaning,
+    dynamic suppression, dynamic loot respawns, improved PvE cooperation, health-system
+    changes, revised AI combat behavior, and a redesigned Quick Action Menu.
+  id: gray-zone-warfare-breakthrough-0-5-2-0
+  game_id: gray-zone-warfare
+  updated_at: '2026-12-01T06:59:29+00:00'
