@@ -11,17 +11,18 @@ events:
   status: confirmed
   updated_at: '2026-10-09T07:21:18.273524+00:00'
 - id: marathon-symbiosis
-  game_id: marathon
+  logical_key: marathon-symbiosis
   title: Symbiosis
   type: major_update
   date: '2026-12-08'
-  source_url: https://www.bungie.net/7/en/News/Article/nighfall_refresh_symbiosis_roadmap
-  notes: Major update introducing permanent PvE, an expanded Perimeter, the Bishop
-    Runner shell, a social space with a firing range, Team Deathmatch, and improved
-    onboarding. Bungie reconfirms December 8 without an exact launch hour; the broader
-    March 2027 evolution remains undated.
   status: confirmed
-  updated_at: '2026-10-07T15:47:52+00:00'
+  source_url: https://www.bungie.net/7/en/News/Article/marathon_symbiosys_update_preview
+  notes: Major update introducing permanent Expedition PvE, a transformed Perimeter,
+    the Bishop Runner shell, a social space with a firing range, Team Deathmatch,
+    gear and progression changes, onboarding improvements, and less-punishing heat
+    and traversal systems. Bungie reconfirms December 8 without an exact launch hour.
+  game_id: marathon
+  updated_at: '2026-12-04T07:04:43+00:00'
 - logical_key: trials-season-6-end
   title: 'Trials Season 6: Frozen Trials ends'
   type: season
@@ -49,35 +50,20 @@ events:
     subscription or game time.
   game_id: world-of-warcraft-forever
   updated_at: '2026-11-03T06:56:22+00:00'
-- logical_key: initial-raids-unlock
+- id: world-of-warcraft-forever-initial-raids-unlock
+  logical_key: initial-raids-unlock
   title: Initial Raids Unlock
   type: major_update
-  status: confirmed
-  date: '2026-12-09'
-  source_url: https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap
-  notes: Blizzard's Forever roadmap explicitly dates new raid unlocks for December
-    9 after the November release. No opening hour or region-specific timing is supplied,
-    so this entry uses the announced all-day date. This milestone is independent of
-    Classic and Retail.
-  id: world-of-warcraft-forever-initial-raids-unlock
-  game_id: world-of-warcraft-forever
-  updated_at: '2026-10-16T06:03:11+00:00'
-- logical_key: season-16-ptr-3-3-0
-  title: Season 16 PTR 3.3.0
-  type: beta
-  status: confirmed
-  start_at: '2026-10-27T10:00:00-07:00'
-  end_at: '2026-11-03T10:00:00-08:00'
+  start_at: '2026-12-09T15:00:00-08:00'
   source_timezone: America/Los_Angeles
-  source_url: https://news.blizzard.com/en-us/article/24302578/the-3-3-0-ptr-what-you-need-to-know
-  notes: 'Official PTR window: October 27 at 10:00 PDT through November 3 at 10:00
-    PST. The PC-only test previews Season 16 systems including War Plans Tactics,
-    reworked activities, Tyrael''s Boons and Horadric Items; it does not establish
-    the live season date.'
-  importance: 2
-  id: diablo-iv-season-16-ptr-3-3-0
-  game_id: diablo-iv
-  updated_at: '2026-10-23T06:00:05+00:00'
+  status: confirmed
+  source_url: https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9
+  notes: Official global unlock is December 9, 2026 at 3:00 p.m. PST, equivalent to
+    December 10 at 00:00 Europe/Prague. Barrow Deeps, Hyjal Summit, and Onyxia's Lair
+    support 10, 20, and 40 players respectively; Onyxia's Lair requires each player
+    to carry the Drakefire Amulet.
+  game_id: world-of-warcraft-forever
+  updated_at: '2026-12-04T07:04:43+00:00'
 - logical_key: mop-classic-joyous-journeys-november-2026
   title: 'Mists of Pandaria Classic: Joyous Journeys begins'
   type: season
@@ -131,17 +117,19 @@ events:
     date remains all-day.
   game_id: wardogs
   updated_at: '2026-11-13T07:02:00+00:00'
-- logical_key: world-pets
+- id: fallout-76-world-pets
+  logical_key: world-pets
   title: World Pets
   type: major_update
   date: '2026-12-01'
   status: confirmed
-  source_url: https://fallout.bethesda.net/en-US/news/inside-the-vault-world-pets-console-public-test-server-available-now
-  notes: Bring camp pets along as travel companions and take on bounty hunts in Skyline
-    Valley.
-  id: fallout-76-world-pets
+  source_url: https://fallout.bethesda.net/en-EU/news/fallout-76-world-pets-release-notes
+  notes: World Pets is now live, adding levelable Cat, Dog, Radhog and Deathclaw companions,
+    renewed Skyline Valley locations and terrain, bounty hunting, a new collectible
+    questline, Season 27 and a City of Steel Legacy Season. Bethesda did not publish
+    an exact maintenance completion hour, so the release remains all-day.
   game_id: fallout-76
-  updated_at: '2026-11-13T07:55:54+00:00'
+  updated_at: '2026-12-04T07:04:43+00:00'
 - logical_key: echoes-of-the-worldcore
   title: 'Midnight: Echoes of the Worldcore'
   type: major_update
@@ -195,16 +183,66 @@ events:
   id: arc-raiders-ceasefire-map-condition
   game_id: arc-raiders
   updated_at: '2026-12-01T06:59:29+00:00'
-- logical_key: breakthrough-0-5-2-0
+- id: gray-zone-warfare-breakthrough-0-5-2-0
+  logical_key: breakthrough-0-5-2-0
   title: Breakthrough 0.5.2.0
   type: major_update
   date: '2026-12-03'
   status: confirmed
-  source_url: https://store.steampowered.com/news/app/2479810/view/677390404958552137
-  notes: MADFINGER confirms the December 3 release date without an exact launch hour.
-    The patch adds refined movement and weapon handling, faster tactical leaning,
-    dynamic suppression, dynamic loot respawns, improved PvE cooperation, health-system
-    changes, revised AI combat behavior, and a redesigned Quick Action Menu.
-  id: gray-zone-warfare-breakthrough-0-5-2-0
+  source_url: https://store.steampowered.com/news/app/2479810/view/677391039676285479
+  notes: MADFINGER confirms Breakthrough 0.5.2.0 is live. The patch rebuilds health
+    and terminal ballistics, improves AI combat, movement and weapon handling, adds
+    dynamic loot respawns and improved PvE cooperation, and introduces an experimental
+    redesigned Quick Action Menu; no exact deployment hour was published.
   game_id: gray-zone-warfare
-  updated_at: '2026-12-01T06:59:29+00:00'
+  updated_at: '2026-12-04T07:04:43+00:00'
+- logical_key: season-27-you-are-special
+  title: 'Season 27: You''re S.P.E.C.I.A.L. begins'
+  type: season
+  date: '2026-12-01'
+  status: confirmed
+  source_url: https://fallout.bethesda.net/en-EU/news/fallout-76-world-pets-release-notes
+  notes: Bethesda confirms Season 27 launched with the World Pets update on December
+    1. No exact post-maintenance opening hour was published, so this is an all-day
+    milestone.
+  id: fallout-76-season-27-you-are-special
+  game_id: fallout-76
+  updated_at: '2026-12-04T07:04:43+00:00'
+- logical_key: winter-seasonal-fish-2026
+  title: Winter Seasonal Fish arrive
+  type: season
+  date: '2026-12-22'
+  status: confirmed
+  source_url: https://fallout.bethesda.net/en-EU/news/fallout-76-world-pets-release-notes
+  notes: The World Pets release notes explicitly confirm that the winter seasonal
+    fish become available December 22. Bethesda publishes no exact opening hour.
+  id: fallout-76-winter-seasonal-fish-2026
+  game_id: fallout-76
+  updated_at: '2026-12-04T07:04:43+00:00'
+- logical_key: bcca-fury-of-the-sunwell
+  title: 'Burning Crusade Classic Anniversary: Fury of the Sunwell'
+  type: major_update
+  start_at: '2027-01-14T15:00:00-08:00'
+  source_timezone: America/Los_Angeles
+  status: confirmed
+  source_url: https://news.blizzard.com/en-us/article/24316572/bcca-fury-of-the-sunwell-arrives-january-14
+  notes: Official global launch is January 14, 2027 at 3:00 p.m. PST / 23:00 GMT,
+    equivalent to January 15 at 00:00 Europe/Prague. The phase adds the Shattered
+    Sun Offensive, Isle of Quel'Danas progression, Magisters' Terrace, and the six-boss
+    Sunwell Plateau raid.
+  id: world-of-warcraft-classic-bcca-fury-of-the-sunwell
+  game_id: world-of-warcraft-classic
+  updated_at: '2026-12-04T07:04:43+00:00'
+- logical_key: turbulent-timeways-december-2026
+  title: Turbulent Timeways begins
+  type: season
+  date: '2026-12-01'
+  status: confirmed
+  source_url: https://news.blizzard.com/en-us/article/24315283/take-a-timely-ride-on-turbulent-timeways-december-1-to-january-26
+  notes: 'Official event window: December 1, 2026 through January 26, 2027. Eight
+    weekly expansion rotations offer increased experience and reputation, the Markeet
+    of the Infinite mount, returning rewards, and new housing decor; Blizzard publishes
+    no exact opening hour.'
+  id: world-of-warcraft-retail-turbulent-timeways-december-2026
+  game_id: world-of-warcraft-retail
+  updated_at: '2026-12-04T07:04:43+00:00'

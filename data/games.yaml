@@ -9,12 +9,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Diablo IV Season 16, Season of Tyrael's Gambit, launches December 1
-    at 9:30 a.m. Pacific Time. It adds a dual Reaper boss encounter, revamped War
-    Plans, Tyrael's Boons, Horadric Items, persistent Helltide changes, and selected
-    permanent features from Season of Hell's Legacy.
+  latest_news: Diablo IV Season 16, Season of Tyrael's Gambit, launched December 1
+    with a dual Reaper encounter, revamped War Plans, Tyrael's Boons, Horadric Items,
+    persistent Helltide changes, and selected permanent features from Season of Hell's
+    Legacy. Patch 3.3.0 also incorporates post-PTR balance changes and fixes.
   latest_news_source_url: https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit
-  latest_news_updated_at: '2026-11-27T07:00:03+00:00'
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: path-of-exile-2
   name: Path of Exile 2
   tracked_event_types:
@@ -42,12 +42,13 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Gray Zone Warfare Breakthrough 0.5.2.0 arrives December 3 with refined
-    movement and weapon handling, faster tactical leaning, dynamic suppression, dynamic
-    loot respawns, improved PvE cooperation, health-system changes, revised AI combat
-    behavior, and a redesigned Quick Action Menu.
-  latest_news_source_url: https://store.steampowered.com/news/app/2479810/view/677390404958552137
-  latest_news_updated_at: '2026-12-01T06:59:29+00:00'
+  latest_news: Gray Zone Warfare Breakthrough 0.5.2.0 is now live with a rebuilt health
+    and terminal-ballistics model, smarter AI combat, refined movement and weapon
+    handling, dynamic loot respawns, improved PvE cooperation, and an experimental
+    redesigned Quick Action Menu. MADFINGER is already working on Patch 0.5.3.0 but
+    has not announced its date.
+  latest_news_source_url: https://store.steampowered.com/news/app/2479810/view/677391039676285479
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: borderlands-4
   name: Borderlands 4
   tracked_event_types:
@@ -58,12 +59,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Borderlands 4's limited Red Chest rarity boost runs through December
-    1 at 9:00 a.m. Pacific Time, increasing the chance for higher-rarity loot from
-    Red Chests. Gearbox is also developing more content for next year but has not
-    announced release dates.
+  latest_news: Borderlands 4's Weekly Activities for December 3-10 are live through
+    a server-side update, including a Triple Threat set of Weekly Big Encore Bosses,
+    a new Weekly Wildcard Mission, and a relocated Maurice's Black Market Vending
+    Machine. Gearbox has not announced a new dated major release.
   latest_news_source_url: https://steamcommunity.com/app/1285190/announcements/
-  latest_news_updated_at: '2026-11-27T07:00:03+00:00'
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: crimson-desert
   name: Crimson Desert
   tracked_event_types:
@@ -106,12 +107,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Marathon Update 1.1.9.7's limited November activities have ended. The
-    next qualifying major calendar milestone remains Symbiosis on December 8, bringing
-    permanent PvE, an expanded Perimeter, the Bishop shell, a social space, Team Deathmatch,
-    and onboarding improvements.
-  latest_news_source_url: https://www.bungie.net/7/en/News/Article/nighfall_refresh_symbiosis_roadmap
-  latest_news_updated_at: '2026-11-27T07:00:03+00:00'
+  latest_news: Marathon's Symbiosis update arrives December 8 with the permanent Expedition
+    PvE mode, a transformed Perimeter, the Bishop shell, a social space, Team Deathmatch,
+    gear and progression changes, and easier traversal through increased heat capacity
+    and lower sprint heat cost. Bungie still has not published an exact launch hour.
+  latest_news_source_url: https://www.bungie.net/7/en/News/Article/marathon_symbiosys_update_preview
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: wardogs
   name: WARDOGS
   tracked_event_types:
@@ -138,12 +139,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'Midnight: Echoes of the Worldcore arrives December 1 with regional
-    maintenance, adding the Return to Dornogal campaign, Talebound, new Lorewalking
-    quests, Turbulent Timeways, and Omnium Folio additions. WoW''s 22nd Anniversary
-    Celebration runs November 17-December 8 at the Caverns of Time.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24317679/midnight-echoes-of-the-worldcore-arrives-on-december-1
-  latest_news_updated_at: '2026-11-20T07:02:19+00:00'
+  latest_news: 'Midnight: Echoes of the Worldcore is now live with the Return to Dornogal
+    campaign, Talebound, new Lorewalking quests, and Omnium Folio additions. Turbulent
+    Timeways runs December 1-January 26 across eight weekly expansion rotations with
+    the Markeet of the Infinite mount and new housing rewards.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24315283/take-a-timely-ride-on-turbulent-timeways-december-1-to-january-26
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: world-of-warcraft-classic
   name: 'World of Warcraft: Classic'
   display_name: WoW:Classic
@@ -155,12 +156,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Mists of Pandaria Classic's Joyous Journeys runs November 18-December
-    9 with a 50 percent experience bonus through level 90. Gods of Zul'Aman remains
-    live in Burning Crusade Classic Anniversary. No additional upcoming major Classic
-    release date was verified.
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24242432/join-the-world-of-warcraft-21st-anniversary-celebration
-  latest_news_updated_at: '2026-11-03T06:56:22+00:00'
+  latest_news: 'Burning Crusade Classic Anniversary: Fury of the Sunwell launches
+    globally January 14 at 3:00 p.m. Pacific Time. The content phase adds the Shattered
+    Sun Offensive and Isle of Quel''Danas progression, Magisters'' Terrace, and the
+    Sunwell Plateau raid with all six bosses available immediately.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24316572/bcca-fury-of-the-sunwell-arrives-january-14
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: world-of-warcraft-forever
   name: 'World of Warcraft: Forever'
   display_name: WoW:Forever
@@ -172,12 +173,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'World of Warcraft: Forever received an official November 25 hotfix
-    rollup with class changes and fixes across dungeons, items, professions, riding,
-    quests, and other systems. Initial raids Barrow Deeps, Hyjal Summit and Onyxia''s
-    Lair remain scheduled for December 9.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026
-  latest_news_updated_at: '2026-11-27T07:00:03+00:00'
+  latest_news: 'World of Warcraft: Forever unlocks Barrow Deeps, Hyjal Summit, and
+    Onyxia''s Lair globally on December 9 at 3:00 p.m. Pacific Time. The raids support
+    10, 20, and 40 players respectively, and Onyxia''s Lair requires each player to
+    carry the Drakefire Amulet.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: enshrouded
   name: Enshrouded
   tracked_event_types:
@@ -188,11 +189,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Hotfix 1.0.1.2 launched November 4, preserving pinned recipes and fixing
-    rare water, deprecated-item, blueprint and login crashes. No upcoming major update
-    or release has a confirmed date.
-  latest_news_source_url: https://enshrouded.com/en-us/news/changelog-for-hotfix-5-v1012
-  latest_news_updated_at: '2026-11-06T07:05:40+00:00'
+  latest_news: Enshrouded released Patch 2 alongside its 2027 roadmap and the Winter
+    Hearth vanity pack. Keen Games plans free updates, paid cosmetic packs, and expansions
+    during 2027, but none of the upcoming major content has a confirmed date.
+  latest_news_source_url: https://enshrouded.com/en-US/news/announcing-enshroudeds-2027-roadmap-our-first-vanity-pack-and-more
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: deep-rock-galactic-rogue-core
   name: 'Deep Rock Galactic: Rogue Core'
   tracked_event_types:
@@ -203,12 +204,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Rogue Core Patch 03.04 launched November 19 with fixes for Balgorath
-    synchronization, missing or misplaced gears, locked-room state, looping weapon
-    audio, and Expenite pickup text. Ghost Ship says the team is now fully focused
-    on Update 4, which still has no confirmed release date.
-  latest_news_source_url: https://steamcommunity.com/app/2605790/announcements/
-  latest_news_updated_at: '2026-11-24T06:58:20+00:00'
+  latest_news: Rogue Core's third Update 4 experimental build adds the Shaterclaw
+    Hunter, a new cosmetic sheet, a quick build overview, reconnect and saved-filter
+    options, balance work, performance improvements, and many fixes. Update 4 remains
+    planned for December, but Ghost Ship has not announced an exact live-branch date.
+  latest_news_source_url: https://store.steampowered.com/news/app/2605790/view/668383205706960044
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: fallout-76
   name: Fallout 76
   tracked_event_types:
@@ -219,9 +220,9 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Fallout 76 goes offline December 1 at 10:00 a.m. Eastern Time to deploy
-    World Pets on all platforms. The update lets players adventure with customizable,
-    levelable pets and adds expanded Skyline Valley content; because Bethesda gives
-    no maintenance completion time, the release remains an all-day calendar event.
-  latest_news_source_url: https://steamcommunity.com/app/1151340/announcements/
-  latest_news_updated_at: '2026-12-01T06:59:29+00:00'
+  latest_news: 'Fallout 76 World Pets is live with levelable combat companions, renewed
+    Skyline Valley locations, bounty hunting, a collectible questline, Season 27:
+    You''re S.P.E.C.I.A.L., and the returning City of Steel Legacy Season. Winter
+    seasonal fish arrive December 22.'
+  latest_news_source_url: https://fallout.bethesda.net/en-EU/news/fallout-76-world-pets-release-notes
+  latest_news_updated_at: '2026-12-04T07:04:43+00:00'

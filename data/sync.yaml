@@ -2,12 +2,11 @@ version: 1
 past_event_retention_days: 30
 games:
   diablo-iv:
-    last_attempt: '2026-11-27T07:00:03+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
-    message: Official Blizzard Diablo IV sources checked after the Developer Update.
-      Season 16, Season of Tyrael's Gambit, is confirmed for December 1 at 9:30 a.m.
-      Pacific Time.
-    last_success: '2026-11-27T07:00:03+00:00'
+    message: Official Blizzard Diablo IV sources checked through the Season 16 launch
+      and Patch 3.3.0. No later qualifying dated milestone was announced.
+    last_success: '2026-12-04T07:04:43+00:00'
   path-of-exile-2:
     last_attempt: '2026-11-13T07:02:00+00:00'
     status: OK
@@ -16,18 +15,17 @@ games:
       milestone was announced.
     last_success: '2026-11-13T07:02:00+00:00'
   gray-zone-warfare:
-    last_attempt: '2026-12-01T06:59:29+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
     message: Official MADFINGER Steam announcements checked. Breakthrough 0.5.2.0
-      is confirmed for December 3 without an exact launch hour.
-    last_success: '2026-12-01T06:59:29+00:00'
+      launched December 3 and no later qualifying date was announced.
+    last_success: '2026-12-04T07:04:43+00:00'
   borderlands-4:
-    last_attempt: '2026-11-27T07:00:03+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: warning
     message: Official Gearbox Steam announcements were checked, but the main Borderlands
-      4 news pages remain inaccessible for complete direct review. The current Red
-      Chest rarity boost has a confirmed December 1 end time; broader next-year content
-      remains undated.
+      4 news pages remain inaccessible for complete direct review. Weekly Activities
+      for December 3-10 are live, and no new major dated milestone was verified.
   crimson-desert:
     last_attempt: '2026-12-01T06:59:29+00:00'
     status: OK
@@ -42,12 +40,11 @@ games:
       confirmed for December 8 without an exact launch hour.
     last_success: '2026-12-01T06:59:29+00:00'
   marathon:
-    last_attempt: '2026-11-27T07:00:03+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
-    message: Official Marathon Update 1.1.9.7 and roadmap sources checked. The limited
-      November activities have ended; Symbiosis remains the next qualifying milestone
-      on December 8.
-    last_success: '2026-11-27T07:00:03+00:00'
+    message: Official Bungie roadmap and Symbiosis preview sources checked. Symbiosis
+      remains confirmed for December 8 without an exact launch hour.
+    last_success: '2026-12-04T07:04:43+00:00'
   wardogs:
     last_attempt: '2026-11-27T07:00:03+00:00'
     status: OK
@@ -56,44 +53,43 @@ games:
       milestone.
     last_success: '2026-11-27T07:00:03+00:00'
   world-of-warcraft-retail:
-    last_attempt: '2026-12-01T06:59:29+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
     message: Official Blizzard Retail sources checked independently. Echoes of the
-      Worldcore is confirmed for December 1 with regional maintenance, and Blizzard
-      corrected the anniversary milestone to the 22nd Anniversary running November
-      17-December 8.
-    last_success: '2026-12-01T06:59:29+00:00'
+      Worldcore and Turbulent Timeways are live; the December 2 hotfix rollup announces
+      no later qualifying milestone.
+    last_success: '2026-12-04T07:04:43+00:00'
   world-of-warcraft-classic:
-    last_attempt: '2026-11-24T06:58:20+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
-    message: Official Blizzard Classic sources checked independently. Joyous Journeys
-      remains confirmed for November 18-December 9; no additional qualifying Classic
-      date was announced.
-    last_success: '2026-11-24T06:58:20+00:00'
+    message: 'Official Blizzard Classic sources checked independently. Burning Crusade
+      Classic Anniversary: Fury of the Sunwell is confirmed for January 14 at 3:00
+      p.m. Pacific Time globally.'
+    last_success: '2026-12-04T07:04:43+00:00'
   world-of-warcraft-forever:
-    last_attempt: '2026-11-27T07:00:03+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
-    message: Official Blizzard Forever roadmap and hotfix sources checked independently.
-      The November 25 hotfix rollup contains class changes and routine fixes; initial
-      raids remain confirmed for December 9.
-    last_success: '2026-11-27T07:00:03+00:00'
+    message: Official Blizzard Forever sources checked independently through the December
+      3 hotfixes and raid announcement. The initial raids are confirmed for December
+      9 at 3:00 p.m. Pacific Time globally.
+    last_success: '2026-12-04T07:04:43+00:00'
   enshrouded:
-    last_attempt: '2026-11-13T07:02:00+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
-    message: Official Enshrouded news checked. Hotfix 1.0.1.2 remains the latest release
-      and no upcoming major update has a confirmed date.
-    last_success: '2026-11-13T07:02:00+00:00'
+    message: Official Enshrouded news checked through Patch 2 and the 2027 roadmap.
+      The roadmap announces future free updates, vanity packs, and expansions but
+      provides no qualifying dates.
+    last_success: '2026-12-04T07:04:43+00:00'
   deep-rock-galactic-rogue-core:
-    last_attempt: '2026-11-24T06:58:20+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
-    message: Official Rogue Core Steam announcements checked. Patch 03.04 is the latest
-      release and contains fixes only; Update 4 remains in development without a confirmed
-      date.
-    last_success: '2026-11-24T06:58:20+00:00'
+    message: Official Rogue Core Steam announcements checked through Experimental
+      Update 4.e3. Update 4 remains planned for December, but no exact release date
+      is confirmed.
+    last_success: '2026-12-04T07:04:43+00:00'
   fallout-76:
-    last_attempt: '2026-12-01T06:59:29+00:00'
+    last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
-    message: Official Bethesda Fallout 76 announcements checked. World Pets remains
-      confirmed for December 1, with maintenance beginning at 10:00 a.m. Eastern Time;
-      the maintenance notice does not confirm an exact completion hour.
-    last_success: '2026-12-01T06:59:29+00:00'
+    message: Official Bethesda Fallout 76 release notes checked. World Pets and Season
+      27 are live, and winter seasonal fish are confirmed for December 22.
+    last_success: '2026-12-04T07:04:43+00:00'
