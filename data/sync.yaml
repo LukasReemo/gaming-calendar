@@ -45,13 +45,6 @@ games:
     message: Official Bungie roadmap and Symbiosis preview sources checked. Symbiosis
       remains confirmed for December 8 without an exact launch hour.
     last_success: '2026-12-04T07:04:43+00:00'
-  wardogs:
-    last_attempt: '2026-11-27T07:00:03+00:00'
-    status: OK
-    message: Official WARDOGS Steam announcements checked through Minor Patch 0.32.
-      The November 25 patch contains player-facing fixes but no new qualifying dated
-      milestone.
-    last_success: '2026-11-27T07:00:03+00:00'
   world-of-warcraft-retail:
     last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
@@ -72,13 +65,6 @@ games:
     message: Official Blizzard Forever sources checked independently through the December
       3 hotfixes and raid announcement. The initial raids are confirmed for December
       9 at 3:00 p.m. Pacific Time globally.
-    last_success: '2026-12-04T07:04:43+00:00'
-  enshrouded:
-    last_attempt: '2026-12-04T07:04:43+00:00'
-    status: OK
-    message: Official Enshrouded news checked through Patch 2 and the 2027 roadmap.
-      The roadmap announces future free updates, vanity packs, and expansions but
-      provides no qualifying dates.
     last_success: '2026-12-04T07:04:43+00:00'
   deep-rock-galactic-rogue-core:
     last_attempt: '2026-12-04T07:04:43+00:00'

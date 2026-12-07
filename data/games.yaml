@@ -113,21 +113,6 @@ games:
     and lower sprint heat cost. Bungie still has not published an exact launch hour.
   latest_news_source_url: https://www.bungie.net/7/en/News/Article/marathon_symbiosys_update_preview
   latest_news_updated_at: '2026-12-04T07:04:43+00:00'
-- id: wardogs
-  name: WARDOGS
-  tracked_event_types:
-  - release
-  - expansion
-  - dlc
-  - season
-  - major_update
-  - beta
-  - early_access
-  latest_news: WARDOGS Minor Patch 0.32 launched November 25, improving Sabatulo load
-    times, highlighting the Community Server bonus, updating the CQ-2X scope reticle,
-    and fixing Gold Exchange pricing updates. No later major release date is confirmed.
-  latest_news_source_url: https://store.steampowered.com/news/app/1867240/view/679641571029681749
-  latest_news_updated_at: '2026-11-27T07:00:03+00:00'
 - id: world-of-warcraft-retail
   name: 'World of Warcraft: Retail'
   display_name: WoW:Retail
@@ -178,21 +163,6 @@ games:
     10, 20, and 40 players respectively, and Onyxia''s Lair requires each player to
     carry the Drakefire Amulet.'
   latest_news_source_url: https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
-- id: enshrouded
-  name: Enshrouded
-  tracked_event_types:
-  - release
-  - expansion
-  - dlc
-  - season
-  - major_update
-  - beta
-  - early_access
-  latest_news: Enshrouded released Patch 2 alongside its 2027 roadmap and the Winter
-    Hearth vanity pack. Keen Games plans free updates, paid cosmetic packs, and expansions
-    during 2027, but none of the upcoming major content has a confirmed date.
-  latest_news_source_url: https://enshrouded.com/en-US/news/announcing-enshroudeds-2027-roadmap-our-first-vanity-pack-and-more
   latest_news_updated_at: '2026-12-04T07:04:43+00:00'
 - id: deep-rock-galactic-rogue-core
   name: 'Deep Rock Galactic: Rogue Core'
