@@ -246,3 +246,15 @@ events:
   id: world-of-warcraft-retail-turbulent-timeways-december-2026
   game_id: world-of-warcraft-retail
   updated_at: '2026-12-04T07:04:43+00:00'
+- logical_key: early-access-launch
+  title: Early Access Launch
+  type: early_access
+  status: confirmed
+  source_url: https://www.gamespress.com/nl/HUNGER-Announces-Open-Beta-for-27-November-Ahead-of-Early-Access-Launc
+  notes: Official Early Access launch was December 3 at 10:00 GMT, equivalent to 11:00
+    Europe/Prague. GOOD FUN CORP subsequently confirmed the game is live.
+  start_at: '2026-12-03T10:00:00Z'
+  source_timezone: Europe/London
+  id: hunger-early-access-launch
+  game_id: hunger
+  updated_at: '2026-12-07T12:36:39.553965+00:00'

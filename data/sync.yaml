@@ -93,3 +93,10 @@ games:
     message: Official Bethesda Fallout 76 release notes checked. World Pets and Season
       27 are live, and winter seasonal fish are confirmed for December 22.
     last_success: '2026-12-04T07:04:43+00:00'
+  hunger:
+    last_attempt: '2026-12-07T12:36:39.553965+00:00'
+    status: OK
+    message: Official Steam announcements and launch press release checked. Early
+      Access launched December 3; Hotfix 1 is live and no exact future major-update
+      date is confirmed.
+    last_success: '2026-12-07T12:36:39.553965+00:00'

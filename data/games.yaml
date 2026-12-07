@@ -226,3 +226,18 @@ games:
     seasonal fish arrive December 22.'
   latest_news_source_url: https://fallout.bethesda.net/en-EU/news/fallout-76-world-pets-release-notes
   latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+- id: hunger
+  name: HUNGER
+  tracked_event_types:
+  - release
+  - expansion
+  - dlc
+  - season
+  - major_update
+  - beta
+  - early_access
+  latest_news: HUNGER launched into Early Access on Steam on December 3. Hotfix 1
+    followed on December 5 with connection, crash, extraction and loot fixes. Further
+    content updates are planned, with no exact upcoming major-update date confirmed.
+  latest_news_source_url: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581156
+  latest_news_updated_at: '2026-12-07T12:36:39.553965+00:00'
