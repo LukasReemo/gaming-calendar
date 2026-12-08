@@ -25,13 +25,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Path of Exile 2 still launches free-to-play on December 11, 2026, introducing
-    the Duelist. The latest registration announcement says two community reward milestones
-    have been unlocked, and existing Early Access owners must register separately
-    and confirm their email to receive them. Registration remains open until December
-    11.
-  latest_news_source_url: https://www.pathofexile.com/forum/view-thread/4011278
-  latest_news_updated_at: '2026-10-20T05:56:05+00:00'
+  latest_news: Path of Exile 2 launches free-to-play on December 11, 2026 at 11:00
+    a.m. Pacific Time. Full Release 1.0 completes the campaign with Acts 5 and 6,
+    adds the Duelist and Shadow classes, introduces the Conquerors of Wraeclast challenge
+    league, and includes broad balance and item changes.
+  latest_news_source_url: https://store.steampowered.com/news/app/2694490/view/698783137904199598
+  latest_news_updated_at: '2026-12-08T06:57:43+00:00'
 - id: gray-zone-warfare
   name: Gray Zone Warfare
   tracked_event_types:
@@ -107,12 +106,13 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Marathon's Symbiosis update arrives December 8 with the permanent Expedition
-    PvE mode, a transformed Perimeter, the Bishop shell, a social space, Team Deathmatch,
-    gear and progression changes, and easier traversal through increased heat capacity
-    and lower sprint heat cost. Bungie still has not published an exact launch hour.
-  latest_news_source_url: https://www.bungie.net/7/en/News/Article/marathon_symbiosys_update_preview
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news: Marathon's Symbiosis update arrives December 8 with permanent Expedition
+    PvE, a transformed Perimeter, the Bishop shell, a social space, Team Deathmatch,
+    gear and progression changes, and broad balance improvements. Open Play Week runs
+    December 8-15, while the cooperative Crew Up event runs from December 8 at noon
+    Pacific Time through December 22 at 10:00 Pacific Time.
+  latest_news_source_url: https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up
+  latest_news_updated_at: '2026-12-08T06:57:43+00:00'
 - id: world-of-warcraft-retail
   name: 'World of Warcraft: Retail'
   display_name: WoW:Retail
@@ -174,12 +174,13 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Rogue Core's third Update 4 experimental build adds the Shaterclaw
-    Hunter, a new cosmetic sheet, a quick build overview, reconnect and saved-filter
-    options, balance work, performance improvements, and many fixes. Update 4 remains
-    planned for December, but Ghost Ship has not announced an exact live-branch date.
-  latest_news_source_url: https://store.steampowered.com/news/app/2605790/view/668383205706960044
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news: Rogue Core's fourth Update 4 experimental build adds two new Risk Vectors
+    for guaranteed Shatterclaw Hunters and extra Krizzok Spawners in later stages,
+    plus Heavy Landing, improved spawn handling, and further fixes and tuning. Update
+    4 remains planned for December, but Ghost Ship has not announced an exact live-branch
+    date.
+  latest_news_source_url: https://steamcommunity.com/app/2605790/announcements/
+  latest_news_updated_at: '2026-12-08T06:57:43+00:00'
 - id: fallout-76
   name: Fallout 76
   tracked_event_types:

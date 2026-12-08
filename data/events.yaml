@@ -1,15 +1,18 @@
 events:
 - id: path-of-exile-2-full-release
-  game_id: path-of-exile-2
+  logical_key: full-release
   title: Full Release 1.0
   type: release
-  date: '2026-12-11'
-  source_url: https://www.pathofexile.com/forum/view-thread/3999366
-  notes: Leaves Early Access and becomes free-to-play, introducing the Duelist. The
-    publisher announces December 11 in Pacific Time; an exact launch hour was not
-    verified, so this all-day entry uses the announced date.
+  start_at: '2026-12-11T11:00:00-08:00'
+  source_timezone: America/Los_Angeles
   status: confirmed
-  updated_at: '2026-10-09T07:21:18.273524+00:00'
+  source_url: https://store.steampowered.com/news/app/2694490/view/698783137904199598
+  notes: Grinding Gear Games confirms the global launch for December 11, 2026 at 11:00
+    a.m. PST, equivalent to 20:00 Europe/Prague. Full Release 1.0 makes the game free-to-play,
+    completes the campaign with Acts 5 and 6, adds the Duelist and Shadow, and launches
+    the Conquerors of Wraeclast league.
+  game_id: path-of-exile-2
+  updated_at: '2026-12-08T06:57:43+00:00'
 - id: marathon-symbiosis
   logical_key: marathon-symbiosis
   title: Symbiosis
@@ -20,9 +23,10 @@ events:
   notes: Major update introducing permanent Expedition PvE, a transformed Perimeter,
     the Bishop Runner shell, a social space with a firing range, Team Deathmatch,
     gear and progression changes, onboarding improvements, and less-punishing heat
-    and traversal systems. Bungie reconfirms December 8 without an exact launch hour.
+    and traversal systems. Bungie reconfirms December 8 without an explicit launch
+    hour.
   game_id: marathon
-  updated_at: '2026-12-04T07:04:43+00:00'
+  updated_at: '2026-12-08T06:57:43+00:00'
 - logical_key: trials-season-6-end
   title: 'Trials Season 6: Frozen Trials ends'
   type: season
@@ -35,21 +39,6 @@ events:
   id: arc-raiders-trials-season-6-end
   game_id: arc-raiders
   updated_at: '2026-10-13T06:04:42.309789+00:00'
-- id: world-of-warcraft-forever-official-release
-  logical_key: official-release
-  title: Official Release
-  type: release
-  status: confirmed
-  start_at: '2026-11-04T15:00:00-08:00'
-  source_timezone: America/Los_Angeles
-  source_url: https://news.blizzard.com/en-us/article/24315820/world-of-warcraft-forever-goes-live-globally-november-4
-  notes: Official global launch is November 4, 2026 at 15:00 PST, November 4 at 23:00
-    UTC, and November 5 at 00:00 Europe/Prague. Launch includes four rulesets, new
-    and reimagined zones, more than 1,000 quests, nine new dungeons, the Skyborne
-    race, the Legacy System and the level-60 journey; access is included with a WoW
-    subscription or game time.
-  game_id: world-of-warcraft-forever
-  updated_at: '2026-11-03T06:56:22+00:00'
 - id: world-of-warcraft-forever-initial-raids-unlock
   logical_key: initial-raids-unlock
   title: Initial Raids Unlock
@@ -92,17 +81,6 @@ events:
     all-day entry records the confirmed start date.'
   game_id: world-of-warcraft-retail
   updated_at: '2026-11-20T07:02:19+00:00'
-- logical_key: update-three
-  title: Update 3
-  type: major_update
-  date: '2026-11-04'
-  status: confirmed
-  source_url: https://steamcommunity.com/app/2605790/announcements/
-  notes: Adds Balgorath, new weapons and traversal equipment, upgrade rerolls, progression
-    changes and host-crash recovery; no exact launch time verified.
-  id: deep-rock-galactic-rogue-core-update-three
-  game_id: deep-rock-galactic-rogue-core
-  updated_at: '2026-11-06T18:36:15.319530+00:00'
 - id: fallout-76-world-pets
   logical_key: world-pets
   title: World Pets
@@ -244,3 +222,18 @@ events:
   id: hunger-early-access-launch
   game_id: hunger
   updated_at: '2026-12-07T12:36:39.553965+00:00'
+- logical_key: crew-up-event
+  title: Crew Up event begins
+  type: season
+  start_at: '2026-12-08T12:00:00-08:00'
+  end_at: '2026-12-22T10:00:00-08:00'
+  source_timezone: America/Los_Angeles
+  status: confirmed
+  source_url: https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up
+  notes: Bungie confirms the cooperative Crew Up event begins December 8 at 12:00
+    p.m. PT and ends December 22 at 10:00 a.m. PT, equivalent to December 8 at 21:00
+    through December 22 at 19:00 Europe/Prague. Its challenges are completed in Symbiosis
+    Expedition PvE with at least one other participating player.
+  id: marathon-crew-up-event
+  game_id: marathon
+  updated_at: '2026-12-08T06:57:43+00:00'

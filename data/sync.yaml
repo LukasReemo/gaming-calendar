@@ -8,12 +8,12 @@ games:
       and Patch 3.3.0. No later qualifying dated milestone was announced.
     last_success: '2026-12-04T07:04:43+00:00'
   path-of-exile-2:
-    last_attempt: '2026-11-13T07:02:00+00:00'
+    last_attempt: '2026-12-08T06:57:43+00:00'
     status: OK
-    message: Official Path of Exile sources checked. Full Release 1.0 remains confirmed
-      for December 11 without a verified exact launch hour; no later qualifying dated
-      milestone was announced.
-    last_success: '2026-11-13T07:02:00+00:00'
+    message: Official Path of Exile sources checked through the December 7 Full Release
+      FAQ and 1.0 patch notes. Full Release 1.0 is confirmed for December 11 at 11:00
+      a.m. PST globally.
+    last_success: '2026-12-08T06:57:43+00:00'
   gray-zone-warfare:
     last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
@@ -40,11 +40,13 @@ games:
       confirmed for December 8 without an exact launch hour.
     last_success: '2026-12-01T06:59:29+00:00'
   marathon:
-    last_attempt: '2026-12-04T07:04:43+00:00'
+    last_attempt: '2026-12-08T06:57:43+00:00'
     status: OK
-    message: Official Bungie roadmap and Symbiosis preview sources checked. Symbiosis
-      remains confirmed for December 8 without an exact launch hour.
-    last_success: '2026-12-04T07:04:43+00:00'
+    message: Official Bungie Symbiosis preview and Open Play Week sources checked.
+      Symbiosis remains confirmed for December 8 without an explicit launch hour;
+      the Crew Up event is confirmed from December 8 at 12:00 p.m. PT through December
+      22 at 10:00 a.m. PT.
+    last_success: '2026-12-08T06:57:43+00:00'
   world-of-warcraft-retail:
     last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
@@ -60,19 +62,19 @@ games:
       p.m. Pacific Time globally.'
     last_success: '2026-12-04T07:04:43+00:00'
   world-of-warcraft-forever:
-    last_attempt: '2026-12-04T07:04:43+00:00'
+    last_attempt: '2026-12-08T06:57:43+00:00'
     status: OK
     message: Official Blizzard Forever sources checked independently through the December
       3 hotfixes and raid announcement. The initial raids are confirmed for December
       9 at 3:00 p.m. Pacific Time globally.
-    last_success: '2026-12-04T07:04:43+00:00'
+    last_success: '2026-12-08T06:57:43+00:00'
   deep-rock-galactic-rogue-core:
-    last_attempt: '2026-12-04T07:04:43+00:00'
+    last_attempt: '2026-12-08T06:57:43+00:00'
     status: OK
     message: Official Rogue Core Steam announcements checked through Experimental
-      Update 4.e3. Update 4 remains planned for December, but no exact release date
+      Update 4.e4. Update 4 remains planned for December, but no exact release date
       is confirmed.
-    last_success: '2026-12-04T07:04:43+00:00'
+    last_success: '2026-12-08T06:57:43+00:00'
   fallout-76:
     last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
