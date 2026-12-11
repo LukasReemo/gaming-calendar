@@ -19,14 +19,13 @@ events:
   type: major_update
   date: '2026-12-08'
   status: confirmed
-  source_url: https://www.bungie.net/7/en/News/Article/marathon_symbiosys_update_preview
-  notes: Major update introducing permanent Expedition PvE, a transformed Perimeter,
-    the Bishop Runner shell, a social space with a firing range, Team Deathmatch,
-    gear and progression changes, onboarding improvements, and less-punishing heat
-    and traversal systems. Bungie reconfirms December 8 without an explicit launch
-    hour.
+  source_url: https://www.bungie.net/7/en/News/article/marathon_update_1_3_0
+  notes: Update 1.3.0 is live with permanent Expedition PvE, Perimeter Reborn, the
+    Bishop Runner shell, LIMBO social space, Team Deathmatch, new gear and equipment,
+    progression changes, broad balance tuning, onboarding improvements, and stability
+    fixes. Bungie published only the December 8 date, not an explicit launch hour.
   game_id: marathon
-  updated_at: '2026-12-08T06:57:43+00:00'
+  updated_at: '2026-12-11T07:01:40+00:00'
 - logical_key: trials-season-6-end
   title: 'Trials Season 6: Frozen Trials ends'
   type: season
@@ -237,3 +236,29 @@ events:
   id: marathon-crew-up-event
   game_id: marathon
   updated_at: '2026-12-08T06:57:43+00:00'
+- logical_key: flickering-flames-reward-pass-end
+  title: Flickering Flames Reward Pass free track ends
+  type: season
+  date: '2026-12-28'
+  status: confirmed
+  source_url: https://arcraiders.com/news/live-update-2-9-0
+  notes: Embark confirms the free Flickering Flames Reward Pass remains available
+    to complete until December 28, 2026. No exact closing hour is published; the Premium
+    Pass remains accessible after that date for owners.
+  id: arc-raiders-flickering-flames-reward-pass-end
+  game_id: arc-raiders
+  updated_at: '2026-12-11T07:01:40+00:00'
+- logical_key: update-four
+  title: Update 4
+  type: major_update
+  date: '2026-12-09'
+  status: confirmed
+  source_url: https://store.steampowered.com/news/app/2605790/view/668383840418401767
+  notes: Ghost Ship confirms Update 4 is live on the main branch. It adds the Balgorath
+    Sanctum Depth 4 biome, Shatterclaw Hunter, a new elevator objective, new grenades
+    and upgrades, Risk Vectors, a second cosmetic sheet, multiplayer auto-pause, and
+    extensive quality-of-life and stability improvements; no exact launch hour was
+    published.
+  id: deep-rock-galactic-rogue-core-update-four
+  game_id: deep-rock-galactic-rogue-core
+  updated_at: '2026-12-11T07:01:40+00:00'

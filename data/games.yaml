@@ -58,12 +58,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Borderlands 4's Weekly Activities for December 3-10 are live through
-    a server-side update, including a Triple Threat set of Weekly Big Encore Bosses,
-    a new Weekly Wildcard Mission, and a relocated Maurice's Black Market Vending
+  latest_news: Borderlands 4's Weekly Activities for December 10-17 are live through
+    a server-side update, featuring Bio-Bulkhead, the A Traitor Within Wildcard Mission
+    with a Vamoose sniper-rifle reward, and a relocated Maurice's Black Market Vending
     Machine. Gearbox has not announced a new dated major release.
-  latest_news_source_url: https://steamcommunity.com/app/1285190/announcements/
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news_source_url: https://steamcommunity.com/app/1285190/
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
 - id: crimson-desert
   name: Crimson Desert
   tracked_event_types:
@@ -74,12 +74,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Crimson Desert Hotfix 2.06.01 began rolling out November 30, correcting
-    a shaded-area yellow tint, climbing without the DLC, blurry UI and character details,
-    misplaced drifting boxes, and other issues. Xbox and Mac App Store availability
-    was still in progress when announced; no later dated major milestone was announced.
-  latest_news_source_url: https://crimsondesert.pearlabyss.com/EN-US/News/Notice/Detail?_boardNo=164
-  latest_news_updated_at: '2026-12-01T06:59:29+00:00'
+  latest_news: Crimson Desert Patch 2.07.00 is live with additional wedding guests,
+    expanded housing path placement, finer door and window positioning, shorter castle
+    construction, and broader fixes and improvements. Pearl Abyss announced no later
+    dated major milestone.
+  latest_news_source_url: https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=167
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
 - id: arc-raiders
   name: ARC Raiders
   tracked_event_types:
@@ -90,12 +90,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: ARC Raiders adds Ceasefire on December 8 as a recurring PvE map condition,
-    offering lower-tension cooperative raids with adjusted loot, stronger ARC enemies,
-    and protections against common griefing. Trials Season 6 still ends January 12,
-    2027.
-  latest_news_source_url: https://arcraiders.com/news/pve-returns-as-map-condition
-  latest_news_updated_at: '2026-12-01T06:59:29+00:00'
+  latest_news: ARC Raiders Live Update 2.9.0 is live with Flickering Flames Part Two,
+    the recurring Ceasefire PvE map condition, two new map conditions, a new Reward
+    Pass, ARC combat improvements, and fixes. The free Flickering Flames Reward Pass
+    remains available through December 28.
+  latest_news_source_url: https://arcraiders.com/news/live-update-2-9-0
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
 - id: marathon
   name: Marathon
   tracked_event_types:
@@ -106,13 +106,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Marathon's Symbiosis update arrives December 8 with permanent Expedition
-    PvE, a transformed Perimeter, the Bishop shell, a social space, Team Deathmatch,
-    gear and progression changes, and broad balance improvements. Open Play Week runs
-    December 8-15, while the cooperative Crew Up event runs from December 8 at noon
-    Pacific Time through December 22 at 10:00 Pacific Time.
-  latest_news_source_url: https://www.bungie.net/7/en-us/News/Article/symbiosis_open_play_week_crew_up
-  latest_news_updated_at: '2026-12-08T06:57:43+00:00'
+  latest_news: 'Marathon Update 1.3.0: Symbiosis is live with permanent Expedition
+    PvE, Perimeter Reborn, the Bishop shell, LIMBO social space, Team Deathmatch,
+    new gear, progression and balance changes. Open Play Week runs through December
+    15 and Crew Up through December 22.'
+  latest_news_source_url: https://www.bungie.net/7/en/News/article/marathon_update_1_3_0
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
 - id: world-of-warcraft-retail
   name: 'World of Warcraft: Retail'
   display_name: WoW:Retail
@@ -124,12 +123,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'Midnight: Echoes of the Worldcore is now live with the Return to Dornogal
-    campaign, Talebound, new Lorewalking quests, and Omnium Folio additions. Turbulent
-    Timeways runs December 1-January 26 across eight weekly expansion rotations with
-    the Markeet of the Infinite mount and new housing rewards.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24315283/take-a-timely-ride-on-turbulent-timeways-december-1-to-january-26
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news: 'Midnight: Echoes of the Worldcore is live, and the December 9 hotfix
+    reduced enemy health and damage in Talebound on Normal difficulty, buffed several
+    class skills, extended stagger duration, and increased Tales of Valor acquisition
+    by 50 percent. Turbulent Timeways continues through January 26.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24315749/hotfixes-december-9-2026
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
 - id: world-of-warcraft-classic
   name: 'World of Warcraft: Classic'
   display_name: WoW:Classic
@@ -158,12 +157,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'World of Warcraft: Forever unlocks Barrow Deeps, Hyjal Summit, and
-    Onyxia''s Lair globally on December 9 at 3:00 p.m. Pacific Time. The raids support
-    10, 20, and 40 players respectively, and Onyxia''s Lair requires each player to
-    carry the Drakefire Amulet.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news: 'World of Warcraft: Forever''s first three raids are live: the 10-player
+    Barrow Deeps, 20-player Hyjal Summit, and 40-player Onyxia''s Lair. European raids
+    reset Wednesdays at 5:00 CET, and entry to Onyxia''s Lair requires the Drakefire
+    Amulet.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
 - id: deep-rock-galactic-rogue-core
   name: 'Deep Rock Galactic: Rogue Core'
   tracked_event_types:
@@ -174,13 +173,13 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Rogue Core's fourth Update 4 experimental build adds two new Risk Vectors
-    for guaranteed Shatterclaw Hunters and extra Krizzok Spawners in later stages,
-    plus Heavy Landing, improved spawn handling, and further fixes and tuning. Update
-    4 remains planned for December, but Ghost Ship has not announced an exact live-branch
-    date.
-  latest_news_source_url: https://steamcommunity.com/app/2605790/announcements/
-  latest_news_updated_at: '2026-12-08T06:57:43+00:00'
+  latest_news: Rogue Core Update 4 is live with the Balgorath Sanctum Depth 4 biome,
+    Shatterclaw Hunter, a new elevator objective, new grenades and upgrades, Risk
+    Vectors, a second cosmetic sheet, multiplayer auto-pause, and extensive quality-of-life
+    and stability work. A follow-up patch further improved reconnect behavior and
+    tuned the Shatterclaw Hunter.
+  latest_news_source_url: https://store.steampowered.com/news/app/2605790/view/668383840418401767
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
 - id: fallout-76
   name: Fallout 76
   tracked_event_types:
@@ -207,8 +206,8 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: HUNGER launched into Early Access on Steam on December 3. Hotfix 1
-    followed on December 5 with connection, crash, extraction and loot fixes. Further
-    content updates are planned, with no exact upcoming major-update date confirmed.
-  latest_news_source_url: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581156
-  latest_news_updated_at: '2026-12-07T12:36:39.553965+00:00'
+  latest_news: HUNGER Hotfix 2 is live with server and backend stability work, connection-loss
+    improvements, exploit and quest fixes, combat balancing, and loot-economy adjustments.
+    The first major content update remains planned only for the broad Q2 2027 window.
+  latest_news_source_url: https://store.steampowered.com/news/app/1752080/view/684147072684785871
+  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
