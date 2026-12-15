@@ -262,3 +262,15 @@ events:
   id: deep-rock-galactic-rogue-core-update-four
   game_id: deep-rock-galactic-rogue-core
   updated_at: '2026-12-11T07:01:40+00:00'
+- logical_key: nomadic-envoy-deals
+  title: Nomadic Envoy Deals begin
+  type: season
+  date: '2026-12-14'
+  status: confirmed
+  source_url: https://arcraiders.com/news/live-update-2-9-0
+  notes: Embark confirms Nomadic Envoy Deals run December 14-25, 2026. Cassio offers
+    12 daily cosmetic deals, each lasting 24 hours and requiring different items;
+    no exact opening hour is published.
+  id: arc-raiders-nomadic-envoy-deals
+  game_id: arc-raiders
+  updated_at: '2026-12-15T07:03:34+00:00'

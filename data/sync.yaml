@@ -2,18 +2,18 @@ version: 1
 past_event_retention_days: 30
 games:
   diablo-iv:
-    last_attempt: '2026-12-04T07:04:43+00:00'
+    last_attempt: '2026-12-15T07:03:34+00:00'
     status: OK
-    message: Official Blizzard Diablo IV sources checked through the Season 16 launch
-      and Patch 3.3.0. No later qualifying dated milestone was announced.
-    last_success: '2026-12-04T07:04:43+00:00'
+    message: Official Blizzard Diablo IV sources checked through Patch 3.3.1 on December
+      15. The patch is live and no later qualifying dated milestone was announced.
+    last_success: '2026-12-15T07:03:34+00:00'
   path-of-exile-2:
-    last_attempt: '2026-12-08T06:57:43+00:00'
+    last_attempt: '2026-12-15T07:03:34+00:00'
     status: OK
-    message: Official Path of Exile sources checked through the December 7 Full Release
-      FAQ and 1.0 patch notes. Full Release 1.0 is confirmed for December 11 at 11:00
-      a.m. PST globally.
-    last_success: '2026-12-08T06:57:43+00:00'
+    message: Official Path of Exile sources checked through the December 11 Full Release
+      1.0 launch. The game is now free-to-play and no later qualifying dated milestone
+      was announced.
+    last_success: '2026-12-15T07:03:34+00:00'
   gray-zone-warfare:
     last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
@@ -27,19 +27,19 @@ games:
       for December 10-17. No new qualifying major release date was announced.
     last_success: '2026-12-11T07:01:40+00:00'
   crimson-desert:
-    last_attempt: '2026-12-11T07:01:40+00:00'
+    last_attempt: '2026-12-15T07:03:34+00:00'
     status: OK
-    message: Official Crimson Desert announcements checked through Patch 2.07.00.
-      The December 9 update is live but announces no new qualifying future calendar
+    message: Official Crimson Desert announcements checked through Patch 2.07.01 on
+      December 11. The hotfix is live and announces no new qualifying future calendar
       date.
-    last_success: '2026-12-11T07:01:40+00:00'
+    last_success: '2026-12-15T07:03:34+00:00'
   arc-raiders:
-    last_attempt: '2026-12-11T07:01:40+00:00'
+    last_attempt: '2026-12-15T07:03:34+00:00'
     status: OK
-    message: Official ARC Raiders news checked through Live Update 2.9.0. Ceasefire
-      and Flickering Flames Part Two are live, and the free Reward Pass is confirmed
-      through December 28.
-    last_success: '2026-12-11T07:01:40+00:00'
+    message: Official ARC Raiders news checked through Live Update 2.9.0. Nomadic
+      Envoy Deals run December 14-25, and the free Flickering Flames Reward Pass remains
+      available through December 28.
+    last_success: '2026-12-15T07:03:34+00:00'
   marathon:
     last_attempt: '2026-12-11T07:01:40+00:00'
     status: OK
@@ -48,12 +48,12 @@ games:
       through December 22.
     last_success: '2026-12-11T07:01:40+00:00'
   world-of-warcraft-retail:
-    last_attempt: '2026-12-11T07:01:40+00:00'
+    last_attempt: '2026-12-15T07:03:34+00:00'
     status: OK
     message: Official Blizzard Retail sources checked independently through the December
-      9 hotfixes. Echoes of the Worldcore and Turbulent Timeways remain live; no later
-      qualifying dated milestone was announced.
-    last_success: '2026-12-11T07:01:40+00:00'
+      11 hotfixes. Echoes of the Worldcore and Turbulent Timeways remain live; no
+      later qualifying dated milestone was announced.
+    last_success: '2026-12-15T07:03:34+00:00'
   world-of-warcraft-classic:
     last_attempt: '2026-12-04T07:04:43+00:00'
     status: OK
@@ -62,12 +62,12 @@ games:
       p.m. Pacific Time globally.'
     last_success: '2026-12-04T07:04:43+00:00'
   world-of-warcraft-forever:
-    last_attempt: '2026-12-11T07:01:40+00:00'
+    last_attempt: '2026-12-15T07:03:34+00:00'
     status: OK
     message: Official Blizzard Forever sources checked independently through the December
-      9 raid launch and hotfixes. Barrow Deeps, Hyjal Summit, and Onyxia’s Lair are
-      now live.
-    last_success: '2026-12-11T07:01:40+00:00'
+      14 hotfixes. The initial raids remain live and no later qualifying dated milestone
+      was announced.
+    last_success: '2026-12-15T07:03:34+00:00'
   deep-rock-galactic-rogue-core:
     last_attempt: '2026-12-11T07:01:40+00:00'
     status: OK

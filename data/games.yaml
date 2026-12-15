@@ -9,12 +9,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Diablo IV Season 16, Season of Tyrael's Gambit, launched December 1
-    with a dual Reaper encounter, revamped War Plans, Tyrael's Boons, Horadric Items,
-    persistent Helltide changes, and selected permanent features from Season of Hell's
-    Legacy. Patch 3.3.0 also incorporates post-PTR balance changes and fixes.
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news: Diablo IV Patch 3.3.1 is live on all platforms with Season of Tyrael's
+    Gambit quest and objective fixes, a correction to the Warlock's Seed of Horazon
+    bonus damage, campaign progression fixes, and stability, performance, and UI improvements.
+    Blizzard announced no later dated major milestone.
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes
+  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
 - id: path-of-exile-2
   name: Path of Exile 2
   tracked_event_types:
@@ -25,12 +25,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Path of Exile 2 launches free-to-play on December 11, 2026 at 11:00
-    a.m. Pacific Time. Full Release 1.0 completes the campaign with Acts 5 and 6,
-    adds the Duelist and Shadow classes, introduces the Conquerors of Wraeclast challenge
-    league, and includes broad balance and item changes.
+  latest_news: Path of Exile 2 Full Release 1.0 is live and the game is now free-to-play.
+    The release completes the campaign with Acts 5 and 6, adds the Duelist and Shadow
+    classes, introduces the Conquerors of Wraeclast challenge league, and includes
+    broad balance and item changes.
   latest_news_source_url: https://store.steampowered.com/news/app/2694490/view/698783137904199598
-  latest_news_updated_at: '2026-12-08T06:57:43+00:00'
+  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
 - id: gray-zone-warfare
   name: Gray Zone Warfare
   tracked_event_types:
@@ -74,12 +74,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Crimson Desert Patch 2.07.00 is live with additional wedding guests,
-    expanded housing path placement, finer door and window positioning, shorter castle
-    construction, and broader fixes and improvements. Pearl Abyss announced no later
-    dated major milestone.
-  latest_news_source_url: https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=167
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+  latest_news: Crimson Desert Patch 2.07.01 is live on all major platforms except
+    the Mac App Store, where rollout remains in progress. The hotfix addresses an
+    occasional crash and unnatural shotgun sound effects; Pearl Abyss announced no
+    later dated major milestone.
+  latest_news_source_url: https://crimsondesert.pearlabyss.com/EN-US/News/Notice/Detail?_boardNo=168
+  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
 - id: arc-raiders
   name: ARC Raiders
   tracked_event_types:
@@ -91,11 +91,12 @@ games:
   - beta
   - early_access
   latest_news: ARC Raiders Live Update 2.9.0 is live with Flickering Flames Part Two,
-    the recurring Ceasefire PvE map condition, two new map conditions, a new Reward
-    Pass, ARC combat improvements, and fixes. The free Flickering Flames Reward Pass
-    remains available through December 28.
+    Snowblind and recurring Ceasefire map conditions, a new Reward Pass, ARC combat
+    improvements, and fixes. Nomadic Envoy Deals run December 14-25 with one 24-hour
+    cosmetic offer per day, while the free Flickering Flames Reward Pass remains available
+    through December 28.
   latest_news_source_url: https://arcraiders.com/news/live-update-2-9-0
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
 - id: marathon
   name: Marathon
   tracked_event_types:
@@ -123,12 +124,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'Midnight: Echoes of the Worldcore is live, and the December 9 hotfix
-    reduced enemy health and damage in Talebound on Normal difficulty, buffed several
-    class skills, extended stagger duration, and increased Tales of Valor acquisition
-    by 50 percent. Turbulent Timeways continues through January 26.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24315749/hotfixes-december-9-2026
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+  latest_news: 'Midnight: Echoes of the Worldcore is live, and the December 11 hotfix
+    further tuned Talebound on Normal difficulty, corrected crowd-control interactions
+    and repeated-hit damage, and changed Glass Cannon to reduce maximum Barrier by
+    50 percent. Turbulent Timeways continues through January 26.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026
+  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
 - id: world-of-warcraft-classic
   name: 'World of Warcraft: Classic'
   display_name: WoW:Classic
@@ -158,11 +159,11 @@ games:
   - beta
   - early_access
   latest_news: 'World of Warcraft: Forever''s first three raids are live: the 10-player
-    Barrow Deeps, 20-player Hyjal Summit, and 40-player Onyxia''s Lair. European raids
-    reset Wednesdays at 5:00 CET, and entry to Onyxia''s Lair requires the Drakefire
-    Amulet.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+    Barrow Deeps, 20-player Hyjal Summit, and 40-player Onyxia''s Lair. The December
+    14 hotfix adjusted Mage Winter''s Chill scaling and fixed spellcasting with Power
+    Overwhelming and Clearcasting in the Barrow Deeps.'
+  latest_news_source_url: https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026
+  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
 - id: deep-rock-galactic-rogue-core
   name: 'Deep Rock Galactic: Rogue Core'
   tracked_event_types:
