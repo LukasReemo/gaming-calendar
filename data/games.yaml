@@ -207,3 +207,18 @@ games:
     Repeating Quests are still in testing without an ETA.
   latest_news_source_url: https://store.steampowered.com/news/app/1752080/view/667259208409809072
   latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+- id: icarus
+  name: ICARUS
+  tracked_event_types:
+  - release
+  - expansion
+  - dlc
+  - season
+  - major_update
+  - beta
+  - early_access
+  latest_news: The free Ursa update launched December 10 with a new trader, missions
+    and a bear mount, alongside the Penned Pals DLC. Week 263 adds workshop armor
+    and continues double experience over the holidays.
+  latest_news_source_url: https://store.steampowered.com/app/1149460/ICARUS/
+  latest_news_updated_at: '2026-12-18T15:01:48.197224+00:00'

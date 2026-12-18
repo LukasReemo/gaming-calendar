@@ -86,3 +86,8 @@ games:
     message: Official HUNGER Steam announcements checked through Hotfix 3. Early Access
       remains live and no exact future major-update date is confirmed.
     last_success: '2026-12-18T06:55:57+00:00'
+  icarus:
+    last_attempt: '2026-12-18T15:01:48.197224+00:00'
+    status: OK
+    message: ''
+    last_success: '2026-12-18T15:01:48.197224+00:00'
