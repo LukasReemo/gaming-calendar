@@ -22,6 +22,15 @@
   or generated feed churn. Repeated identical syncs must leave source files unchanged.
 - Keep unrelated user edits intact. Start scheduled runs from current main in a
   clean checkout. Follow branch protection; report any push/deployment blocker.
+- Use the connected GitHub app to publish authorized changes. Check the current
+  remote branch head and preserve concurrent changes; publish related files in one
+  commit and follow branch protection. Do not rely on local Git push credentials.
+- After publishing changes that trigger deployment, use the connected GitHub app
+  to verify that the commit's build and GitHub Pages deployment both succeed.
+  Fetch the live calendar and compare it with the validated preview. Report the
+  commit, workflow result, and any deployment blocker; do not claim deployment
+  succeeded while it is pending or failed. Documentation-only changes that do not
+  trigger deployment require no new deployment.
 - The scheduler and exact twice-weekly schedule are configured separately in Codex.
 
 ## World of Warcraft tracking scopes
