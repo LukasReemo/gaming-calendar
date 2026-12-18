@@ -66,20 +66,6 @@ events:
   id: world-of-warcraft-classic-mop-classic-joyous-journeys-november-2026
   game_id: world-of-warcraft-classic
   updated_at: '2026-11-03T06:56:22+00:00'
-- id: world-of-warcraft-retail-21st-anniversary-celebration
-  logical_key: 21st-anniversary-celebration
-  title: 22nd Anniversary Celebration begins
-  type: season
-  date: '2026-11-17'
-  status: confirmed
-  source_url: https://news.blizzard.com/en-us/article/24316098/join-the-world-of-warcraft-22nd-anniversary-celebration
-  notes: 'Official event window: November 17 through December 8, 2026, at the Caverns
-    of Time in Tanaris. The celebration grants up to 20 percent bonus experience and
-    reputation and offers Warband-wide activities, event currencies and the Loyal
-    Watchman ensemble. Blizzard supplies no exact opening or closing hour, so this
-    all-day entry records the confirmed start date.'
-  game_id: world-of-warcraft-retail
-  updated_at: '2026-11-20T07:02:19+00:00'
 - id: fallout-76-world-pets
   logical_key: world-pets
   title: World Pets
@@ -274,3 +260,56 @@ events:
   id: arc-raiders-nomadic-envoy-deals
   game_id: arc-raiders
   updated_at: '2026-12-15T07:03:34+00:00'
+- logical_key: goblin-greedings-2026
+  title: Goblin Greedings begins
+  type: season
+  date: '2026-12-18'
+  status: confirmed
+  source_url: https://news.blizzard.com/en-us/article/24243642/goblins-and-gifts-galore-in-goblin-greedings
+  notes: Blizzard confirms Goblin Greedings runs December 18, 2026 through January
+    6, 2027 across all realms, with the March of the Goblins reputation board, bonus
+    Tree of Whispers caches, and free shop gifts. No exact opening hour is published.
+  id: diablo-iv-goblin-greedings-2026
+  game_id: diablo-iv
+  updated_at: '2026-12-18T06:55:57+00:00'
+- logical_key: midwinter-blight-2026
+  title: Midwinter Blight begins
+  type: season
+  start_at: '2026-12-22T10:00:00-08:00'
+  end_at: '2027-01-05T10:00:00-08:00'
+  source_timezone: America/Los_Angeles
+  status: confirmed
+  source_url: https://news.blizzard.com/en-us/article/24322563/brave-the-midwinter-blight
+  notes: Blizzard confirms Midwinter Blight runs from December 22, 2026 at 10:00 a.m.
+    PST through January 5, 2027 at 10:00 a.m. PST, equivalent to 19:00 Europe/Prague
+    at both boundaries. The Red-Cloaked Horror and Blightfiends appear across Helltides,
+    Infernal Hordes, and Dungeons with increased rewards.
+  id: diablo-iv-midwinter-blight-2026
+  game_id: diablo-iv
+  updated_at: '2026-12-18T06:55:57+00:00'
+- logical_key: operation-jingle-shells-2026
+  title: 'Operation: Jingle Shells begins'
+  type: season
+  date: '2026-12-16'
+  status: confirmed
+  source_url: https://store.steampowered.com/news/app/2479810/view/706665705156640959
+  notes: 'MADFINGER confirms Operation: Jingle Shells runs December 16, 2026 through
+    January 5, 2027. The event adds community deliveries, hidden Christmas gifts,
+    festive mortar shells, cosmetics, decorated Base Camps, holiday radio music, and
+    northern lights; no exact opening hour is published.'
+  id: gray-zone-warfare-operation-jingle-shells-2026
+  game_id: gray-zone-warfare
+  updated_at: '2026-12-18T06:55:57+00:00'
+- logical_key: hardcore-ruleset-launch
+  title: Hardcore Ruleset launches
+  type: major_update
+  start_at: '2027-02-04T15:00:00-08:00'
+  source_timezone: America/Los_Angeles
+  status: confirmed
+  source_url: https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4
+  notes: 'Blizzard confirms the WoW: Forever Hardcore Ruleset launches globally February
+    4, 2027 at 3:00 p.m. PST, equivalent to February 5 at 00:00 Europe/Prague. The
+    permanent-death ruleset is included with an active World of Warcraft subscription.'
+  id: world-of-warcraft-forever-hardcore-ruleset-launch
+  game_id: world-of-warcraft-forever
+  updated_at: '2026-12-18T06:55:57+00:00'

@@ -9,12 +9,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Diablo IV Patch 3.3.1 is live on all platforms with Season of Tyrael's
-    Gambit quest and objective fixes, a correction to the Warlock's Seed of Horazon
-    bonus damage, campaign progression fixes, and stability, performance, and UI improvements.
-    Blizzard announced no later dated major milestone.
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes
-  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
+  latest_news: Diablo IV Midwinter Blight runs December 22 through January 5, bringing
+    the Red-Cloaked Horror and Blightfiends to Helltides, Infernal Hordes, and Dungeons
+    with increased rewards. Goblin Greedings is also live through January 6.
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24322563/brave-the-midwinter-blight
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: path-of-exile-2
   name: Path of Exile 2
   tracked_event_types:
@@ -25,12 +24,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Path of Exile 2 Full Release 1.0 is live and the game is now free-to-play.
-    The release completes the campaign with Acts 5 and 6, adds the Duelist and Shadow
-    classes, introduces the Conquerors of Wraeclast challenge league, and includes
-    broad balance and item changes.
-  latest_news_source_url: https://store.steampowered.com/news/app/2694490/view/698783137904199598
-  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
+  latest_news: Grinding Gear Games is rolling out post-launch Path of Exile 2 1.0
+    improvements over the coming days, including lower Conquerors of Wraeclast troop
+    costs and endgame balance work. No new major release date was announced.
+  latest_news_source_url: https://store.steampowered.com/app/2694490/news/
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: gray-zone-warfare
   name: Gray Zone Warfare
   tracked_event_types:
@@ -41,13 +39,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Gray Zone Warfare Breakthrough 0.5.2.0 is now live with a rebuilt health
-    and terminal-ballistics model, smarter AI combat, refined movement and weapon
-    handling, dynamic loot respawns, improved PvE cooperation, and an experimental
-    redesigned Quick Action Menu. MADFINGER is already working on Patch 0.5.3.0 but
-    has not announced its date.
-  latest_news_source_url: https://store.steampowered.com/news/app/2479810/view/677391039676285479
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news: 'Gray Zone Warfare Patch 0.5.3.0 is live with Operation: Jingle Shells,
+    improvements, balance changes, and bug fixes. The seasonal event runs December
+    16 through January 5 with community deliveries, hidden gifts, festive mortar shells,
+    cosmetics, and decorated Base Camps.'
+  latest_news_source_url: https://store.steampowered.com/news/app/2479810/view/706665705156640959
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: borderlands-4
   name: Borderlands 4
   tracked_event_types:
@@ -58,12 +55,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Borderlands 4's Weekly Activities for December 10-17 are live through
-    a server-side update, featuring Bio-Bulkhead, the A Traitor Within Wildcard Mission
-    with a Vamoose sniper-rifle reward, and a relocated Maurice's Black Market Vending
-    Machine. Gearbox has not announced a new dated major release.
+  latest_news: Borderlands 4's Weekly Activities for December 17 through January 7
+    are live through server-side updates, covering three holiday rotations of Encore
+    Bosses, Wildcard Missions, rewards, and Maurice's Black Market locations. Gearbox
+    has not announced a new dated major release.
   latest_news_source_url: https://steamcommunity.com/app/1285190/
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: crimson-desert
   name: Crimson Desert
   tracked_event_types:
@@ -74,12 +71,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Crimson Desert Patch 2.07.01 is live on all major platforms except
-    the Mac App Store, where rollout remains in progress. The hotfix addresses an
-    occasional crash and unnatural shotgun sound effects; Pearl Abyss announced no
-    later dated major milestone.
-  latest_news_source_url: https://crimsondesert.pearlabyss.com/EN-US/News/Notice/Detail?_boardNo=168
-  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
+  latest_news: Crimson Desert Patch 2.07.03 is rolling out to fix crashes when moving
+    the new Winter Festival trees. It follows Patch 2.07.02, which improved Royal
+    Trading, recruitment, Honorary Greymane skills, shops, trade goods, and winter
+    housing decorations.
+  latest_news_source_url: https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=173
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: arc-raiders
   name: ARC Raiders
   tracked_event_types:
@@ -90,13 +87,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: ARC Raiders Live Update 2.9.0 is live with Flickering Flames Part Two,
-    Snowblind and recurring Ceasefire map conditions, a new Reward Pass, ARC combat
-    improvements, and fixes. Nomadic Envoy Deals run December 14-25 with one 24-hour
-    cosmetic offer per day, while the free Flickering Flames Reward Pass remains available
-    through December 28.
-  latest_news_source_url: https://arcraiders.com/news/live-update-2-9-0
-  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
+  latest_news: ARC Raiders Update 2.10.0 is live with the Remnant Stencil Set, matchmaking
+    experiments, quest sorting by current map, steerable heavy-landing recovery rolls,
+    and several fixes. Nomadic Envoy Deals continue through December 25 and the free
+    Flickering Flames Reward Pass through December 28.
+  latest_news_source_url: https://arcraiders.com/news/store-update-2-10-0
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: marathon
   name: Marathon
   tracked_event_types:
@@ -107,12 +103,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'Marathon Update 1.3.0: Symbiosis is live with permanent Expedition
-    PvE, Perimeter Reborn, the Bishop shell, LIMBO social space, Team Deathmatch,
-    new gear, progression and balance changes. Open Play Week runs through December
-    15 and Crew Up through December 22.'
-  latest_news_source_url: https://www.bungie.net/7/en/News/article/marathon_update_1_3_0
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+  latest_news: Marathon Update 1.3.0.1 is live with a shorter Deathmatch rotation,
+    corrected Expedition series reward requirements, a Maverick Schema fix, item-economy
+    tuning, weapon and interface fixes, and updated achievements. Crew Up continues
+    through December 22.
+  latest_news_source_url: https://www.bungie.net/7/en/News/Article/marathon_update_1_3_0_1
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: world-of-warcraft-retail
   name: 'World of Warcraft: Retail'
   display_name: WoW:Retail
@@ -124,12 +120,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'Midnight: Echoes of the Worldcore is live, and the December 11 hotfix
-    further tuned Talebound on Normal difficulty, corrected crowd-control interactions
-    and repeated-hit damage, and changed Glass Cannon to reduce maximum Barrier by
-    50 percent. Turbulent Timeways continues through January 26.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026
-  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
+  latest_news: 'Midnight: Echoes of the Worldcore is live, and the December 15 hotfix
+    substantially increased Omnium Folio damage and healing runes, improved Talebound
+    revives and encounter clarity, and fixed progression issues. Turbulent Timeways
+    continues through January 26.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24315749/hotfixes-december-15-2026
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: world-of-warcraft-classic
   name: 'World of Warcraft: Classic'
   display_name: WoW:Classic
@@ -158,12 +154,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'World of Warcraft: Forever''s first three raids are live: the 10-player
-    Barrow Deeps, 20-player Hyjal Summit, and 40-player Onyxia''s Lair. The December
-    14 hotfix adjusted Mage Winter''s Chill scaling and fixed spellcasting with Power
-    Overwhelming and Clearcasting in the Barrow Deeps.'
-  latest_news_source_url: https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026
-  latest_news_updated_at: '2026-12-15T07:03:34+00:00'
+  latest_news: 'World of Warcraft: Forever launches its permanent-death Hardcore Ruleset
+    globally on February 4 at 3:00 p.m. PST. Access is included with an active World
+    of Warcraft subscription.'
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: deep-rock-galactic-rogue-core
   name: 'Deep Rock Galactic: Rogue Core'
   tracked_event_types:
@@ -174,13 +169,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Rogue Core Update 4 is live with the Balgorath Sanctum Depth 4 biome,
-    Shatterclaw Hunter, a new elevator objective, new grenades and upgrades, Risk
-    Vectors, a second cosmetic sheet, multiplayer auto-pause, and extensive quality-of-life
-    and stability work. A follow-up patch further improved reconnect behavior and
-    tuned the Shatterclaw Hunter.
-  latest_news_source_url: https://store.steampowered.com/news/app/2605790/view/668383840418401767
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+  latest_news: Rogue Core Patch RC:EA:04:02:00 is live with fixes for reconnects,
+    negotiations, saved runs, achievements, weapons, the Shatterclaw Hunter, DualSense
+    Bluetooth input, and a client freeze. Update 4 remains the current major content
+    release.
+  latest_news_source_url: https://store.steampowered.com/news/app/2605790/view/686399506833473724
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
 - id: fallout-76
   name: Fallout 76
   tracked_event_types:
@@ -207,8 +201,9 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: HUNGER Hotfix 2 is live with server and backend stability work, connection-loss
-    improvements, exploit and quest fixes, combat balancing, and loot-economy adjustments.
-    The first major content update remains planned only for the broad Q2 2027 window.
-  latest_news_source_url: https://store.steampowered.com/news/app/1752080/view/684147072684785871
-  latest_news_updated_at: '2026-12-11T07:01:40+00:00'
+  latest_news: HUNGER Hotfix 3 is live with fixes for connection loss when entering
+    Expeditions, revised matchmaking, combat and quest corrections, and quality-of-life
+    improvements. Reconnect remains temporarily disabled, and fixes for Daily and
+    Repeating Quests are still in testing without an ETA.
+  latest_news_source_url: https://store.steampowered.com/news/app/1752080/view/667259208409809072
+  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
