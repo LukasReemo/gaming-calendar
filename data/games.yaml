@@ -120,12 +120,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'Midnight: Echoes of the Worldcore is live, and the December 15 hotfix
-    substantially increased Omnium Folio damage and healing runes, improved Talebound
-    revives and encounter clarity, and fixed progression issues. Turbulent Timeways
-    continues through January 26.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24315749/hotfixes-december-15-2026
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: The December 21 World of Warcraft hotfix corrects rotating housing
+    decor, restores capped Nebulous Voidcache rewards through replacement caches,
+    and fixes Nightfallen reputation resets. Echoes of the Worldcore and Turbulent
+    Timeways remain live.
+  latest_news_source_url: https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-21-2026
+  latest_news_updated_at: '2026-12-22T06:58:28+00:00'
 - id: world-of-warcraft-classic
   name: 'World of Warcraft: Classic'
   display_name: WoW:Classic
@@ -201,12 +201,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: HUNGER Hotfix 3 is live with fixes for connection loss when entering
-    Expeditions, revised matchmaking, combat and quest corrections, and quality-of-life
-    improvements. Reconnect remains temporarily disabled, and fixes for Daily and
-    Repeating Quests are still in testing without an ETA.
-  latest_news_source_url: https://store.steampowered.com/news/app/1752080/view/667259208409809072
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: HUNGER Update 1 is in development with sound improvements, new quests,
+    a new map, and Weapon Specialisation. GOOD FUN CORP plans one final hotfix before
+    its holiday break, but has not announced an exact date for either milestone.
+  latest_news_source_url: https://steamcommunity.com/app/1752080/allnews/
+  latest_news_updated_at: '2026-12-22T06:58:28+00:00'
 - id: icarus
   name: ICARUS
   tracked_event_types:
