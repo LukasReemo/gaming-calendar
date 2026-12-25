@@ -299,3 +299,62 @@ events:
   id: world-of-warcraft-forever-hardcore-ruleset-launch
   game_id: world-of-warcraft-forever
   updated_at: '2026-12-18T06:55:57+00:00'
+- logical_key: holiday-double-xp-2026
+  title: Holiday Double XP Weekend begins
+  type: season
+  date: '2026-12-24'
+  status: confirmed
+  source_url: https://fallout.bethesda.net/en-US/games/fallout-76/seasons
+  notes: Bethesda’s Season 27 Community Calendar lists Double XP Weekend for December
+    24 through 28. The official calendar provides dates only.
+  id: fallout-76-holiday-double-xp-2026
+  game_id: fallout-76
+  updated_at: '2026-12-25T06:55:54+00:00'
+- logical_key: holiday-seasonal-fish-run-2026
+  title: Holiday Seasonal Fish Run begins
+  type: season
+  date: '2026-12-24'
+  status: confirmed
+  source_url: https://fallout.bethesda.net/en-US/games/fallout-76/seasons
+  notes: Bethesda’s Season 27 Community Calendar lists a limited Seasonal Fish Run
+    for December 24 through 28, separate from the December 22 winter fish arrival.
+    The official calendar provides dates only.
+  id: fallout-76-holiday-seasonal-fish-run-2026
+  game_id: fallout-76
+  updated_at: '2026-12-25T06:55:54+00:00'
+- logical_key: cryo-archive-pve-expedition
+  title: Cryo Archive opens in PvE Expedition
+  type: major_update
+  date: '2026-12-15'
+  status: confirmed
+  source_url: https://www.bungie.net/7/en-us/News/Article/symbiosis_to_evolved
+  notes: Bungie confirms Cryo Archive enters PvE Expedition on December 15 with new
+    encounters, Crew Objectives, enemies and a Challenge Run. The announcement does
+    not give a launch hour.
+  id: marathon-cryo-archive-pve-expedition
+  game_id: marathon
+  updated_at: '2026-12-25T06:55:54+00:00'
+- logical_key: patch-1-0-1
+  title: Patch 1.0.1
+  type: major_update
+  date: '2026-12-23'
+  status: confirmed
+  source_url: https://pathofexile2.com/community/post/24252
+  notes: The first substantial post-launch patch adds support gems and unique drops,
+    rebalances traps and crossbows, and expands the Conquerors of Wraeclast endgame.
+    The confirmed release day is recorded without assuming an exact deployment hour.
+  id: path-of-exile-2-patch-1-0-1
+  game_id: path-of-exile-2
+  updated_at: '2026-12-25T06:55:54+00:00'
+- logical_key: winter-veil-2026
+  title: Feast of Winter Veil begins
+  type: season
+  date: '2026-12-15'
+  status: confirmed
+  source_url: https://news.blizzard.com/en-us/article/24315750/the-festive-feast-of-winter-veil-fun-has-begun
+  notes: Blizzard confirms Retail Winter Veil runs December 15 through January 2.
+    The event includes holiday quests, new cosmetics and housing decor, a Greench
+    mount drop, and presents from December 25. No opening hour was published.
+  id: world-of-warcraft-retail-winter-veil-2026
+  game_id: world-of-warcraft-retail
+  updated_at: '2026-12-25T06:55:54+00:00'

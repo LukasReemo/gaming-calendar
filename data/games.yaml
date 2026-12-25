@@ -24,11 +24,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Grinding Gear Games is rolling out post-launch Path of Exile 2 1.0
-    improvements over the coming days, including lower Conquerors of Wraeclast troop
-    costs and endgame balance work. No new major release date was announced.
-  latest_news_source_url: https://store.steampowered.com/app/2694490/news/
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: Patch 1.0.1 adds two support gems and three unique items, rebalances
+    traps and crossbows, and updates the Conquerors of Wraeclast endgame. Subsequent
+    hotfixes address crashes and a stuck Waystone. No future major update date is
+    confirmed.
+  latest_news_source_url: https://pathofexile2.com/community/post/24252
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: gray-zone-warfare
   name: Gray Zone Warfare
   tracked_event_types:
@@ -71,12 +72,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Crimson Desert Patch 2.07.03 is rolling out to fix crashes when moving
-    the new Winter Festival trees. It follows Patch 2.07.02, which improved Royal
-    Trading, recruitment, Honorary Greymane skills, shops, trade goods, and winter
-    housing decorations.
-  latest_news_source_url: https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=173
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: Pearl Abyss CEO Heo Jin-young says the Switch 2 port is planned for
+    the first half of 2027 and more single-player DLC is in the works. There is no
+    exact date for either.
+  latest_news_source_url: https://rcg.news/crimson-desert-hits-switch-2-in-first-half-of-2027-as-pearl-abyss-reveals-new-desert-mmo/
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: arc-raiders
   name: ARC Raiders
   tracked_event_types:
@@ -87,12 +87,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: ARC Raiders Update 2.10.0 is live with the Remnant Stencil Set, matchmaking
-    experiments, quest sorting by current map, steerable heavy-landing recovery rolls,
-    and several fixes. Nomadic Envoy Deals continue through December 25 and the free
-    Flickering Flames Reward Pass through December 28.
-  latest_news_source_url: https://arcraiders.com/news/store-update-2-10-0
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: Store Update 2.11.0 adds the Anchor Beard, ends the console-only crossplay
+    test and continues fair-play improvements. Embark is investigating an issue hiding
+    Envoy Calendar offers from players below level 25. The free Flickering Flames
+    reward track remains available through December 28.
+  latest_news_source_url: https://arcraiders.com/news/store-update-2-11-0
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: marathon
   name: Marathon
   tracked_event_types:
@@ -103,12 +103,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Marathon Update 1.3.0.1 is live with a shorter Deathmatch rotation,
-    corrected Expedition series reward requirements, a Maverick Schema fix, item-economy
-    tuning, weapon and interface fixes, and updated achievements. Crew Up continues
-    through December 22.
-  latest_news_source_url: https://www.bungie.net/7/en/News/Article/marathon_update_1_3_0_1
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: Cryo Archive is now available in PvE Expedition with new enemies, Crew
+    Objectives and a Challenge Run. Bungie plans a Free Starter Edition alongside
+    Evolved in March 2027, with no exact date announced.
+  latest_news_source_url: https://www.bungie.net/7/en-us/News/Article/marathon_free_starter_edition_announcement
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: world-of-warcraft-retail
   name: 'World of Warcraft: Retail'
   display_name: WoW:Retail
@@ -120,12 +119,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: The December 21 World of Warcraft hotfix corrects rotating housing
-    decor, restores capped Nebulous Voidcache rewards through replacement caches,
-    and fixes Nightfallen reputation resets. Echoes of the Worldcore and Turbulent
-    Timeways remain live.
-  latest_news_source_url: https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-21-2026
-  latest_news_updated_at: '2026-12-22T06:58:28+00:00'
+  latest_news: Blizzard moved Midnight’s Eclipse update from late January to a provisional
+    mid-February window, with a full reveal of The Last Titan planned after it. Midnight
+    Season 2 has no confirmed end date. Winter Veil runs through January 2.
+  latest_news_source_url: https://news.blizzard.com/en-us/article/24319213/wow-forever-hardcore-ruleset-midnight-season-2-eclipse-update-and-more-in-wow-weekly
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: world-of-warcraft-classic
   name: 'World of Warcraft: Classic'
   display_name: WoW:Classic
@@ -154,11 +152,12 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'World of Warcraft: Forever launches its permanent-death Hardcore Ruleset
-    globally on February 4 at 3:00 p.m. PST. Access is included with an active World
-    of Warcraft subscription.'
-  latest_news_source_url: https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: The permanent-death Hardcore Ruleset still launches globally at 15:00
+    PST on February 4 and is included with an active World of Warcraft subscription.
+    Blizzard plans to show a separate major Forever update after Retail’s Eclipse
+    patch, without a date.
+  latest_news_source_url: https://news.blizzard.com/en-gb/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: deep-rock-galactic-rogue-core
   name: 'Deep Rock Galactic: Rogue Core'
   tracked_event_types:
@@ -169,12 +168,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: Rogue Core Patch RC:EA:04:02:00 is live with fixes for reconnects,
-    negotiations, saved runs, achievements, weapons, the Shatterclaw Hunter, DualSense
-    Bluetooth input, and a client freeze. Update 4 remains the current major content
-    release.
-  latest_news_source_url: https://store.steampowered.com/news/app/2605790/view/686399506833473724
-  latest_news_updated_at: '2026-12-18T06:55:57+00:00'
+  latest_news: Update 4 remains the current major content release. Build RC:EA:04:02:01
+    fixes a client issue that could prevent players from pulling the backup generator
+    cable after the host approached it.
+  latest_news_source_url: https://steamcommunity.com/games/2605790/announcements/detail/394791526213878082
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: fallout-76
   name: Fallout 76
   tracked_event_types:
@@ -185,12 +183,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: 'Fallout 76 World Pets is live with levelable combat companions, renewed
-    Skyline Valley locations, bounty hunting, a collectible questline, Season 27:
-    You''re S.P.E.C.I.A.L., and the returning City of Steel Legacy Season. Winter
-    seasonal fish arrive December 22.'
-  latest_news_source_url: https://fallout.bethesda.net/en-EU/news/fallout-76-world-pets-release-notes
-  latest_news_updated_at: '2026-12-04T07:04:43+00:00'
+  latest_news: Season 27 and World Pets are live, and winter seasonal fish arrived
+    December 22. Bethesda’s calendar lists Double XP and a limited Seasonal Fish Run
+    from December 24 through 28.
+  latest_news_source_url: https://fallout.bethesda.net/en-US/games/fallout-76/seasons
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: hunger
   name: HUNGER
   tracked_event_types:
@@ -201,11 +198,11 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: HUNGER Update 1 is in development with sound improvements, new quests,
-    a new map, and Weapon Specialisation. GOOD FUN CORP plans one final hotfix before
-    its holiday break, but has not announced an exact date for either milestone.
-  latest_news_source_url: https://steamcommunity.com/app/1752080/allnews/
-  latest_news_updated_at: '2026-12-22T06:58:28+00:00'
+  latest_news: Hotfix 4 rebalances Serine’s abilities and chest armor swap times and
+    fixes the Auster reload. The first major update, Into the Cauldron, is in development
+    with new content and broader gameplay fixes; there is no exact release date.
+  latest_news_source_url: https://steamcommunity.com/games/1752080/announcements/detail/616593804975146402
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
 - id: icarus
   name: ICARUS
   tracked_event_types:
@@ -216,8 +213,8 @@ games:
   - major_update
   - beta
   - early_access
-  latest_news: The free Ursa update launched December 10 with a new trader, missions
-    and a bear mount, alongside the Penned Pals DLC. Week 263 adds workshop armor
-    and continues double experience over the holidays.
-  latest_news_source_url: https://store.steampowered.com/app/1149460/ICARUS/
-  latest_news_updated_at: '2026-12-18T15:01:48.197224+00:00'
+  latest_news: Week 264 adds Skulk breeding, genetic variants and a new serum, while
+    holiday double XP continues. Planet-crafted backpacks are planned for the following
+    week, with no exact date announced.
+  latest_news_source_url: https://steamcommunity.com/games/1149460/announcements/detail/689776572217952594
+  latest_news_updated_at: '2026-12-25T06:55:54+00:00'
